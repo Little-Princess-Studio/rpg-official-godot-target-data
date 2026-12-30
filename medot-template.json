@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "pluginId": "rpg-official-godot-target-data",
+  "templateIds": [],
+  "frontend": "frontend/index.ts",
+  "dependencies": ["official-rpg"],
+  "composition": {
+    "kind": "feature",
+    "forTemplates": ["standard"],
+    "forTargets": [],
+    "requires": [],
+    "provides": [
+      {
+        "slotId": "rpg.godot.project-data",
+        "contractId": "rpg.godot.project-data",
+        "contractVersion": "1",
+        "dataFormats": ["medot.standard-json.v1"]
+      }
+    ],
+    "defaults": []
+  }
+}

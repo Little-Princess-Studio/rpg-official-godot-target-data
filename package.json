@@ -1,0 +1,19 @@
+{
+  "name": "@medot/rpg-official-godot-target-data",
+  "version": "0.1.0",
+  "description": "Godot 4 project data provider for the official RPG template.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./frontend/index.ts",
+    "./provider": "./frontend/provider.ts"
+  },
+  "files": [
+    "frontend",
+    "medot-template.json",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@medot/editor-core": "*"
+  }
+}

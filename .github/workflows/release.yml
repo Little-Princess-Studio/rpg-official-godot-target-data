@@ -1,0 +1,17 @@
+name: Release Plugin
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    uses: Little-Princess-Studio/medot-official-plugin-registry/.github/workflows/publish-plugin.yml@main
+    with:
+      plugin_name: 'RPG Godot 4 Project Data'
+      plugin_description: 'Godot 4 project data provider for the official RPG template.'
+      target: 'any'
+      sibling_repos: 'Little-Princess-Studio/medot-official-rpg'
+    secrets: inherit
